@@ -1,2 +1,2 @@
 # inversfot
-software  para  la gestión de  una  farmacia  
+software  para  la gestión de inventario muy efectivo
